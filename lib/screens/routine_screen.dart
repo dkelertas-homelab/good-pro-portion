@@ -177,7 +177,6 @@ class _MoveTile extends StatelessWidget {
         label,
         style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 14),
       ),
-      subtitle: move.textOnly ? const Text('Text-only step') : null,
       trailing: Text(
         '${seconds}s',
         style: Theme.of(context).textTheme.bodySmall,

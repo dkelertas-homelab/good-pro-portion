@@ -130,7 +130,7 @@ function buildAll(theme /* 'teal' | 'coral' */) {
     </div>
     ${[
       ['march','March on the spot'],
-      ['armCircles','Arm circles (text only)'],
+      ['armCircles','Arm circles'],
       ['goodMorning','Good mornings'],
       ['squat','Slow squats'],
     ].map(([k,n]) => `

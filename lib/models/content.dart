@@ -7,7 +7,6 @@ class Move {
     required this.mistakes,
     required this.easier,
     required this.harder,
-    this.textOnly = false,
     this.cue = '',
   });
 
@@ -18,7 +17,6 @@ class Move {
   final String mistakes;
   final String easier;
   final String harder;
-  final bool textOnly;
 
   /// One short line shown under the name during the exercise.
   final String cue;
@@ -31,7 +29,6 @@ class Move {
     mistakes: j['mistakes'] as String,
     easier: j['easier'] as String,
     harder: j['harder'] as String,
-    textOnly: j['textOnly'] == true,
     cue: j['cue'] as String? ?? '',
   );
 }
